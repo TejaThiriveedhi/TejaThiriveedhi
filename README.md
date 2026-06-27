@@ -76,13 +76,6 @@ End-to-end RAG pipeline built from scratch without LangChain — to demonstrate 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TejaThiriveedhi&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TejaThiriveedhi&layout=compact&theme=default&hide_border=true" height="150"/>
-</p>
-
 ---
 
 ## 📫 Connect
